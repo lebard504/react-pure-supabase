@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Core Frontend</title><script>(function () {
+      const saved = localStorage.getItem('theme');
+      const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const wantDark = saved ? saved === 'dark' : systemDark;
+      document.documentElement.classList.toggle('dark', wantDark);
+    })();</script><script defer="defer" src="/bundle.js"></script></head><body><div id="root"></div></body></html>

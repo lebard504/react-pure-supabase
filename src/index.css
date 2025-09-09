@@ -1,0 +1,129 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  width: 100%;
+  color-scheme: light dark;
+  color: #242424;
+  background-color: white;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+.no-overflow-anchoring {
+  overflow-anchor: none;
+}
+
+.scrollable-container {
+  overflow-y: auto;
+  scrollbar-width: thin; /* Firefox */
+  scrollbar-color: #9ca3af #e5e7eb; /* Thumb and track colors */
+}
+
+/* For Chrome, Edge, and Safari */
+.scrollable-container::-webkit-scrollbar {
+  width: 8px; /* Adjust the width of the scrollbar */
+}
+
+.scrollable-container::-webkit-scrollbar-thumb {
+  background-color: #9ca3af; /* Thumb color */
+  border-radius: 8px; /* Rounded corners */
+}
+
+.scrollable-container::-webkit-scrollbar-track {
+  background-color: #e5e7eb; /* Track color */
+  border-radius: 8px;
+}
+
+
+.bg-custom-blue {
+  background-color: #d3e5f9;
+}
+
+.swal2-confirm {
+  background-color: #2563eb !important; 
+  color: white !important;
+  border-radius: 6px;
+  padding: 10px 20px;
+  font-weight: bold;
+  border: none;
+}
+
+.swal2-cancel {
+  background-color: #e5e7eb !important; 
+  color: black !important;
+  border-radius: 6px;
+  padding: 10px 20px;
+  font-weight: bold;
+  border: none;
+}
+
+.swal2-confirm:hover {
+  background-color: #1e40af !important; 
+}
+
+.swal2-cancel:hover {
+  background-color: #d1d5db !important; 
+}
+
+
+.scrollbar-left::-webkit-scrollbar {
+  width: 8px; 
+}
+
+.scrollbar-left::-webkit-scrollbar-thumb {
+  background-color: #d3e5f9; 
+  border-radius: 4px;
+}
+
+.scrollbar-left::-webkit-scrollbar-track {
+  background-color: transparent; 
+}
+
+
+.scrollbar-left {
+  scrollbar-width: thin;
+  scrollbar-color: #d3e5f9 transparent;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  overflow-x: hidden; 
+}
+
+body {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  background-color: white;
+}
+
+span.inline-flex.items-center.rounded-l-md {
+  border-radius: 5px 0px 0px 5px !important; 
+}
+
+html, body, #root { height: 100%; }
+body { background-color: transparent; }
